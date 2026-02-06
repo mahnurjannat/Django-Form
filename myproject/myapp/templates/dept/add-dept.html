@@ -1,0 +1,17 @@
+{% extends 'master/base.html' %}
+
+
+{% block body %}
+
+<!-- ===== FORM CARD ===== -->
+<div class="card">
+    <h2>Create </h2>
+    <form method="post">
+        {% csrf_token %}
+        {{dept}}
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <button class="btn btn-secondary" type="reset">Cancel</button>
+    </form>
+</div>
+
+{% endblock body %}
